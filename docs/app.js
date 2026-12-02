@@ -1,3 +1,9 @@
+// Altere para false quando a manutenção terminar.
+const AVISO_INSTABILIDADE_ATIVO = true;
+if(AVISO_INSTABILIDADE_ATIVO){
+  const notice=document.getElementById('maintenanceNotice');
+  if(notice&&typeof notice.showModal==='function')notice.showModal();
+}
 const $=id=>document.getElementById(id), nf=new Intl.NumberFormat('pt-BR');
 const PATH={mun:'camadas/Malha Municipal territorial.geojson',ti:'camadas/Terras Indigenas.geojson',road:'camadas/Trechos de Rodovias.geojson',energy:'camadas/Trechos de Linhas de Transmissão.geojson',ucEst:'camadas/Unidades de Conservação Estaduais.geojson',ucFed:'camadas/Unidades de Conservação Federais.geojson',eventActive:'data/eventos_ativos.geojson',eventObs:'data/eventos_observacao.geojson'};
 const S={env:'maranhao',all:[],filtered:[],status:null,map:null,layers:{},base:{},charts:{},geo:{},territory:null};
@@ -42,6 +48,7 @@ function initMap(){
   // Hierarquia fixa: nenhum polígono ou linha fica acima dos focos.
   S.map.createPane('dadosTerritoriais'); S.map.getPane('dadosTerritoriais').style.zIndex=410;
   S.map.createPane('mapbiomasPane'); S.map.getPane('mapbiomasPane').style.zIndex=350; S.map.getPane('mapbiomasPane').style.pointerEvents='none';
+  S.map.createPane('choroPane'); S.map.getPane('choroPane').style.zIndex=390;
   S.map.createPane('focosPane'); S.map.getPane('focosPane').style.zIndex=640;
   S.map.createPane('prioridadePane'); S.map.getPane('prioridadePane').style.zIndex=650;
   S.focusRenderer=L.canvas({pane:'focosPane',padding:.35,tolerance:7});
@@ -202,12 +209,19 @@ function renderFocos(){
 }
 
 function renderHeat(){
-  if(S.layers.heat)S.map.removeLayer(S.layers.heat);
-  const pts=S.filtered
-    .filter(f=>Array.isArray(f.geometry?.coordinates)&&Number.isFinite(f.geometry.coordinates[0])&&Number.isFinite(f.geometry.coordinates[1]))
-    .map(f=>[f.geometry.coordinates[1],f.geometry.coordinates[0],1]);
-  S.layers.heat=L.heatLayer(pts,{pane:'dadosTerritoriais',radius:26,blur:18,maxZoom:11,minOpacity:.38,gradient:{0.15:'#2c7bb6',0.35:'#00a6ca',0.5:'#ffff8c',0.7:'#fdae61',0.85:'#f46d43',1:'#d7191c'}});
-  if($('kernelOn')?.checked)S.layers.heat.addTo(S.map)
+  if(S.layers.heat){S.map.removeLayer(S.layers.heat);S.layers.heat=null;}
+  if(!$('kernelOn')?.checked)return;
+  if(typeof L.heatLayer!=='function'){
+    console.warn('Densidade indisponível: Leaflet.heat não carregou.');
+    $('kernelOn').checked=false;
+    return;
+  }
+  try{
+    const pts=S.filtered.filter(f=>Array.isArray(f.geometry?.coordinates)&&Number.isFinite(f.geometry.coordinates[0])&&Number.isFinite(f.geometry.coordinates[1])).map(f=>[f.geometry.coordinates[1],f.geometry.coordinates[0],1]);
+    if(!pts.length)return;
+    S.layers.heat=L.heatLayer(pts,{radius:26,blur:18,maxZoom:11,minOpacity:.38,gradient:{0.15:'#2c7bb6',0.35:'#00a6ca',0.5:'#ffff8c',0.7:'#fdae61',0.85:'#f46d43',1:'#d7191c'}}).addTo(S.map);
+    if(S.layers.heat._canvas)S.layers.heat._canvas.style.pointerEvents='none';
+  }catch(e){console.error('Erro na densidade:',e);$('kernelOn').checked=false;}
 }
 
 function drawer(f){
@@ -271,12 +285,8 @@ function events(){
 
 function renderAll(){
   cards();
-  renderFocos();
-  analytics();
-  comparisons();
-  if(S.env==='maranhao')protectedTables();
-  events();
-  if($('choroOn')?.checked)drawChoropleth()
+  for(const fn of [renderFocos,analytics,comparisons,...(S.env==='maranhao'?[protectedTables]:[]),events]){try{fn()}catch(e){console.error('Erro em '+fn.name,e);}}
+  if(S.env==='maranhao'&&$('choroOn')?.checked)drawChoropleth();else clearChoropleth()
 }
 
 async function loadGeo(key){
@@ -301,25 +311,47 @@ async function toggleGeo(key,on,style,nameType){
   }
 }
 
+let choroRevision=0;
+function clearChoropleth(){
+  choroRevision++;
+  if(S.layers.choro){S.map.removeLayer(S.layers.choro);S.layers.choro=null;}
+  $('choroLegend')?.classList.add('hidden');
+}
+function municipalCode(p){
+  const code=String(val(p,'CD_MUN','cd_mun','codigo_ibge','cod_ibge','municipio_codigo','codigo_municipio','id_municipio')??'').trim();
+  return /^\d{7}$/.test(code)?code:null;
+}
 async function drawChoropleth(){
+  clearChoropleth();
+  const revision=choroRevision;
+  if(S.env!=='maranhao'||!$('choroOn')?.checked)return;
   try{
     const g=await loadGeo('mun');
-    if(S.layers.choro)S.map.removeLayer(S.layers.choro);
-    const counts=countBy(S.filtered,f=>normalize(focusProps(f).municipio));
-    S.layers.choro=L.geoJSON(g,{
-      pane:'dadosTerritoriais',interactive:false,
-      style:f=>{
-        const n=counts[normalize(propName(featureProps(f),'mun'))]||0;
-        const c=n>50?'#a50f15':n>20?'#de2d26':n>10?'#fb6a4a':n>5?'#fcae91':n>0?'#fdd0c2':'#fff5f0';
-        return{color:'#fff',weight:1,fillColor:c,fillOpacity:.72}
-      },
-      onEachFeature:(f,l)=>{
-        const name=propName(featureProps(f),'mun'),n=counts[normalize(name)]||0;
-        l.bindTooltip(`${name}: ${nf.format(n)} focos`,{sticky:true})
-      }
+    if(revision!==choroRevision||S.env!=='maranhao'||!$('choroOn')?.checked)return;
+    const byCode=new Map(),byName=new Map();
+    for(const f of S.filtered.filter(isMA)){
+      const p=focusProps(f),code=municipalCode(p),name=normalize(p.municipio);
+      if(code)byCode.set(code,(byCode.get(code)||0)+1);
+      if(name)byName.set(name,(byName.get(name)||0)+1);
+    }
+    const features=(g.features||[]).filter(f=>{
+      const p=featureProps(f),code=municipalCode(p);
+      const uf=normalize(val(p,'SIGLA_UF','sigla_uf','UF','uf','NM_UF','estado'));
+      return code?code.startsWith('21'):uf?['MA','MARANHAO','21'].includes(uf):true;
     });
-    if($('choroOn')?.checked){S.layers.choro.addTo(S.map);bringFocosForward()}
-  }catch(e){alert('Erro na malha municipal: '+e.message)}
+    const count=f=>{
+      const p=featureProps(f),code=municipalCode(p),name=normalize(propName(p,'mun'));
+      // Nome normalizado inclui registros sem código; recorte restrito ao Maranhão.
+      return byName.get(name)??(code?byCode.get(code):0)??0;
+    };
+    S.layers.choro=L.geoJSON({type:'FeatureCollection',features},{
+      pane:'choroPane',interactive:true,
+      style:f=>{const n=count(f);return {color:'#777',weight:.8,fillColor:n>50?'#a50f15':n>20?'#de2d26':n>10?'#fb6a4a':n>5?'#fcae91':n>0?'#fdd0c2':'#fff5f0',fillOpacity:.72};},
+      onEachFeature:(f,l)=>{const tip=document.createElement('span');tip.textContent=`${propName(featureProps(f),'mun')}: ${nf.format(count(f))} focos`;l.bindTooltip(tip,{sticky:true});}
+    }).addTo(S.map);
+    $('choroLegend')?.classList.remove('hidden');
+    bringFocosForward();
+  }catch(e){if(revision===choroRevision){console.error('Erro na malha municipal:',e);$('choroOn').checked=false;clearChoropleth();alert('Erro na malha municipal: '+e.message);}}
 }
 
 async function territoryOptions(type){
@@ -451,7 +483,7 @@ function wire(){
   if($('ucFedOn'))$('ucFedOn').onchange=e=>toggleGeo('ucFed',e.target.checked,{color:'#2b8a5a',weight:2,dashArray:'6,4',fillOpacity:.04},'uc');
   if($('roadsOn'))$('roadsOn').onchange=e=>toggleGeo('road',e.target.checked,{color:'#c0392b',weight:2,opacity:.8},'road');
   if($('energyOn'))$('energyOn').onchange=e=>toggleGeo('energy',e.target.checked,{color:'#7a5c00',weight:2,opacity:.8,dashArray:'4,3'},'other');
-  if($('choroOn'))$('choroOn').onchange=e=>e.target.checked?drawChoropleth():S.layers.choro&&S.map.removeLayer(S.layers.choro);
+  if($('choroOn'))$('choroOn').onchange=e=>e.target.checked?drawChoropleth():clearChoropleth();
   document.querySelectorAll('input[name=base]').forEach(r=>r.onchange=e=>{
     Object.values(S.base).forEach(l=>S.map.removeLayer(l));
     S.base[e.target.value].addTo(S.map);
