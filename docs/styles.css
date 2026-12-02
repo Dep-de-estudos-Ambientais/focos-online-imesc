@@ -182,3 +182,16 @@ canvas{box-sizing:border-box}
 .mapbiomas-legend span{display:flex;align-items:center;gap:7px;line-height:1.2}
 .mapbiomas-legend i{display:inline-block;width:13px;height:13px;min-width:13px;border:1px solid #0002;border-radius:2px}
 .mapbiomas-legend small{line-height:1.4}
+
+/* Comunicado temporário */
+#maintenanceNotice{width:min(510px,calc(100% - 32px));max-height:90vh;overflow:auto;border:0;border-top:5px solid #e0aa2f;border-radius:15px;padding:26px;color:#263238;background:#fff;box-shadow:0 16px 60px #0005;line-height:1.6}
+#maintenanceNotice::backdrop{background:rgba(15,23,42,.58)}
+#maintenanceNotice h2{margin:6px 0;font-size:24px;line-height:1.25}
+#maintenanceNotice p{margin:14px 0}
+.notice-icon{font-size:30px;color:#a16207}
+.notice-close{position:absolute;right:12px;top:12px;border:0;background:#f1f3f5;border-radius:50%;width:34px;height:34px;font-size:23px;cursor:pointer}
+.notice-signature{border-top:1px solid #e4e7eb;padding-top:12px;font-weight:700;font-size:12px}
+.notice-confirm{margin-top:18px;width:100%;padding:12px;border:0;border-radius:8px;background:#a52822;color:#fff;font-weight:700;cursor:pointer}
+.choro-legend{display:grid;gap:5px;font-size:11px;margin:8px 0 12px}
+.choro-legend span{display:flex;align-items:center;gap:7px}
+.choro-legend i{width:15px;height:12px;border:1px solid #aaa;display:inline-block}
