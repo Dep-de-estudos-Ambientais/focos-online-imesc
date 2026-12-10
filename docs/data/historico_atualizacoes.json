@@ -1,40 +1,140 @@
 {
-  "gerado_em": "2026-12-09T16:00:10-03:00",
+  "gerado_em": "2026-12-10T12:00:25-03:00",
   "total_registros": 100,
   "ultimas_atualizacoes": [
     {
-      "data_hora": "2026-12-09T16:00:10-03:00",
+      "data_hora": "2026-12-10T12:00:25-03:00",
       "tipo": "exportacao",
       "situacao": "sucesso",
       "mensagem": "Cinco arquivos da plataforma gerados localmente.",
-      "ciclo_id": "72c0bd3099ce",
+      "ciclo_id": "08440cb2ed41",
       "arquivos_exportados": 5
     },
     {
-      "data_hora": "2026-12-09T14:00:09-03:00",
+      "data_hora": "2026-12-10T10:07:54-03:00",
       "tipo": "processamento",
       "situacao": "sucesso",
       "mensagem": "Processamento do ciclo concluído.",
-      "ciclo_id": "534ad3201b8b",
-      "duracao_segundos": 5.0
+      "ciclo_id": "be8ea48bacf2",
+      "duracao_segundos": 469.0
     },
     {
-      "data_hora": "2026-12-09T14:00:09-03:00",
+      "data_hora": "2026-12-10T10:07:54-03:00",
       "tipo": "publicacao",
       "situacao": "adiada_ou_sem_alteracoes",
       "mensagem": "Sem envio neste ciclo: intervalo de quatro horas ou arquivos sem alterações.",
-      "ciclo_id": "534ad3201b8b"
+      "ciclo_id": "be8ea48bacf2"
     },
     {
-      "data_hora": "2026-12-09T14:00:09-03:00",
+      "data_hora": "2026-12-10T10:07:53-03:00",
       "tipo": "exportacao",
       "situacao": "sucesso",
       "mensagem": "Cinco arquivos da plataforma gerados localmente.",
-      "ciclo_id": "534ad3201b8b",
+      "ciclo_id": "be8ea48bacf2",
       "arquivos_exportados": 5
     }
   ],
   "historico": [
+    {
+      "data_hora": "2026-12-10T12:00:25-03:00",
+      "tipo": "exportacao",
+      "situacao": "sucesso",
+      "mensagem": "Cinco arquivos da plataforma gerados localmente.",
+      "ciclo_id": "08440cb2ed41",
+      "arquivos_exportados": 5
+    },
+    {
+      "data_hora": "2026-12-10T10:07:54-03:00",
+      "tipo": "processamento",
+      "situacao": "sucesso",
+      "mensagem": "Processamento do ciclo concluído.",
+      "ciclo_id": "be8ea48bacf2",
+      "duracao_segundos": 469.0
+    },
+    {
+      "data_hora": "2026-12-10T10:07:54-03:00",
+      "tipo": "publicacao",
+      "situacao": "adiada_ou_sem_alteracoes",
+      "mensagem": "Sem envio neste ciclo: intervalo de quatro horas ou arquivos sem alterações.",
+      "ciclo_id": "be8ea48bacf2"
+    },
+    {
+      "data_hora": "2026-12-10T10:07:53-03:00",
+      "tipo": "exportacao",
+      "situacao": "sucesso",
+      "mensagem": "Cinco arquivos da plataforma gerados localmente.",
+      "ciclo_id": "be8ea48bacf2",
+      "arquivos_exportados": 5
+    },
+    {
+      "data_hora": "2026-12-10T08:21:54-03:00",
+      "tipo": "processamento",
+      "situacao": "erro",
+      "mensagem": "Ciclo encerrado com erro; consultar log local.",
+      "ciclo_id": "2aaf48fdfecd",
+      "duracao_segundos": 0.2
+    },
+    {
+      "data_hora": "2026-12-09T22:22:28-03:00",
+      "tipo": "processamento",
+      "situacao": "sucesso",
+      "mensagem": "Processamento do ciclo concluído.",
+      "ciclo_id": "beae8c6aeed4",
+      "duracao_segundos": 52.7
+    },
+    {
+      "data_hora": "2026-12-09T22:22:28-03:00",
+      "tipo": "publicacao",
+      "situacao": "adiada_ou_sem_alteracoes",
+      "mensagem": "Sem envio neste ciclo: intervalo de quatro horas ou arquivos sem alterações.",
+      "ciclo_id": "beae8c6aeed4"
+    },
+    {
+      "data_hora": "2026-12-09T22:22:28-03:00",
+      "tipo": "exportacao",
+      "situacao": "sucesso",
+      "mensagem": "Cinco arquivos da plataforma gerados localmente.",
+      "ciclo_id": "beae8c6aeed4",
+      "arquivos_exportados": 5
+    },
+    {
+      "data_hora": "2026-12-09T18:00:30-03:00",
+      "tipo": "processamento",
+      "situacao": "sucesso",
+      "mensagem": "Processamento do ciclo concluído.",
+      "ciclo_id": "e26d5fba5340",
+      "duracao_segundos": 26.2
+    },
+    {
+      "data_hora": "2026-12-09T18:00:30-03:00",
+      "tipo": "publicacao",
+      "situacao": "adiada_ou_sem_alteracoes",
+      "mensagem": "Sem envio neste ciclo: intervalo de quatro horas ou arquivos sem alterações.",
+      "ciclo_id": "e26d5fba5340"
+    },
+    {
+      "data_hora": "2026-12-09T18:00:30-03:00",
+      "tipo": "exportacao",
+      "situacao": "sucesso",
+      "mensagem": "Cinco arquivos da plataforma gerados localmente.",
+      "ciclo_id": "e26d5fba5340",
+      "arquivos_exportados": 5
+    },
+    {
+      "data_hora": "2026-12-09T16:00:26-03:00",
+      "tipo": "processamento",
+      "situacao": "sucesso",
+      "mensagem": "Processamento do ciclo concluído.",
+      "ciclo_id": "72c0bd3099ce",
+      "duracao_segundos": 22.2
+    },
+    {
+      "data_hora": "2026-12-09T16:00:26-03:00",
+      "tipo": "publicacao",
+      "situacao": "sucesso",
+      "mensagem": "Dados enviados ao GitHub; aguardando disponibilização no Pages.",
+      "ciclo_id": "72c0bd3099ce"
+    },
     {
       "data_hora": "2026-12-09T16:00:10-03:00",
       "tipo": "exportacao",
@@ -728,110 +828,6 @@
       "mensagem": "Ciclo encerrado com erro; consultar log local.",
       "ciclo_id": "4995696cef1d",
       "duracao_segundos": 155.5
-    },
-    {
-      "data_hora": "2026-11-29T11:16:25-03:00",
-      "tipo": "processamento",
-      "situacao": "erro",
-      "mensagem": "Ciclo encerrado com erro; consultar log local.",
-      "ciclo_id": "2839f90f5bd7",
-      "duracao_segundos": 38.0
-    },
-    {
-      "data_hora": "2026-11-29T11:14:17-03:00",
-      "tipo": "processamento",
-      "situacao": "erro",
-      "mensagem": "Ciclo encerrado com erro; consultar log local.",
-      "ciclo_id": "5e5226377817",
-      "duracao_segundos": 130.2
-    },
-    {
-      "data_hora": "2026-11-29T01:25:25-03:00",
-      "tipo": "processamento",
-      "situacao": "erro",
-      "mensagem": "Ciclo encerrado com erro; consultar log local.",
-      "ciclo_id": "bd5854a86b4f",
-      "duracao_segundos": 39.8
-    },
-    {
-      "data_hora": "2026-11-29T01:16:52-03:00",
-      "tipo": "processamento",
-      "situacao": "erro",
-      "mensagem": "Ciclo encerrado com erro; consultar log local.",
-      "ciclo_id": "72d2ae83fe71",
-      "duracao_segundos": 53.0
-    },
-    {
-      "data_hora": "2026-11-29T01:07:57-03:00",
-      "tipo": "processamento",
-      "situacao": "erro",
-      "mensagem": "Ciclo encerrado com erro; consultar log local.",
-      "ciclo_id": "5f022e3cb1dc",
-      "duracao_segundos": 73.2
-    },
-    {
-      "data_hora": "2026-11-29T00:56:31-03:00",
-      "tipo": "processamento",
-      "situacao": "erro",
-      "mensagem": "Ciclo encerrado com erro; consultar log local.",
-      "ciclo_id": "1ca23567d3c2",
-      "duracao_segundos": 71.9
-    },
-    {
-      "data_hora": "2026-11-29T00:00:49-03:00",
-      "tipo": "processamento",
-      "situacao": "erro",
-      "mensagem": "Ciclo encerrado com erro; consultar log local.",
-      "ciclo_id": "277b984f369d",
-      "duracao_segundos": 40.4
-    },
-    {
-      "data_hora": "2026-11-28T23:44:19-03:00",
-      "tipo": "processamento",
-      "situacao": "erro",
-      "mensagem": "Ciclo encerrado com erro; consultar log local.",
-      "ciclo_id": "d1f05b6346af",
-      "duracao_segundos": 42.1
-    },
-    {
-      "data_hora": "2026-11-28T23:31:10-03:00",
-      "tipo": "processamento",
-      "situacao": "erro",
-      "mensagem": "Ciclo encerrado com erro; consultar log local.",
-      "ciclo_id": "0a8173350167",
-      "duracao_segundos": 35.2
-    },
-    {
-      "data_hora": "2026-11-28T23:25:35-03:00",
-      "tipo": "processamento",
-      "situacao": "erro",
-      "mensagem": "Ciclo encerrado com erro; consultar log local.",
-      "ciclo_id": "f8d5d3dc3c53",
-      "duracao_segundos": 43.8
-    },
-    {
-      "data_hora": "2026-11-28T23:16:24-03:00",
-      "tipo": "processamento",
-      "situacao": "erro",
-      "mensagem": "Ciclo encerrado com erro; consultar log local.",
-      "ciclo_id": "cbff2f2b414e",
-      "duracao_segundos": 36.1
-    },
-    {
-      "data_hora": "2026-11-28T23:06:57-03:00",
-      "tipo": "processamento",
-      "situacao": "erro",
-      "mensagem": "Ciclo encerrado com erro; consultar log local.",
-      "ciclo_id": "457c5dbda8d8",
-      "duracao_segundos": 37.5
-    },
-    {
-      "data_hora": "2026-11-28T23:05:06-03:00",
-      "tipo": "processamento",
-      "situacao": "erro",
-      "mensagem": "Ciclo encerrado com erro; consultar log local.",
-      "ciclo_id": "390080985279",
-      "duracao_segundos": 52.8
     }
   ]
 }
