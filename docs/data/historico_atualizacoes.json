@@ -1,40 +1,247 @@
 {
-  "gerado_em": "2026-12-25T16:20:41-03:00",
+  "gerado_em": "2026-12-25T20:47:12-03:00",
   "total_registros": 100,
   "ultimas_atualizacoes": [
     {
-      "data_hora": "2026-12-25T16:20:41-03:00",
+      "data_hora": "2026-12-25T20:47:12-03:00",
       "tipo": "exportacao",
       "situacao": "sucesso",
       "mensagem": "Cinco arquivos da plataforma gerados localmente.",
-      "ciclo_id": "0ff509f7cadb",
+      "ciclo_id": "af7dfbb0ac90",
       "arquivos_exportados": 5
     },
     {
-      "data_hora": "2026-12-25T13:07:55-03:00",
+      "data_hora": "2026-12-25T18:26:27-03:00",
       "tipo": "processamento",
       "situacao": "sucesso",
       "mensagem": "Processamento do ciclo concluído.",
-      "ciclo_id": "dd1637d9be9d",
-      "duracao_segundos": 16.7
+      "ciclo_id": "f5a858e604ac",
+      "duracao_segundos": 18.6
     },
     {
-      "data_hora": "2026-12-25T13:07:55-03:00",
+      "data_hora": "2026-12-25T18:26:26-03:00",
       "tipo": "publicacao",
       "situacao": "adiada_ou_sem_alteracoes",
       "mensagem": "Sem envio neste ciclo: intervalo de quatro horas ou arquivos sem alterações.",
-      "ciclo_id": "dd1637d9be9d"
+      "ciclo_id": "f5a858e604ac"
     },
     {
-      "data_hora": "2026-12-25T13:07:55-03:00",
+      "data_hora": "2026-12-25T18:26:26-03:00",
       "tipo": "exportacao",
       "situacao": "sucesso",
       "mensagem": "Cinco arquivos da plataforma gerados localmente.",
-      "ciclo_id": "dd1637d9be9d",
+      "ciclo_id": "f5a858e604ac",
       "arquivos_exportados": 5
     }
   ],
   "historico": [
+    {
+      "data_hora": "2026-12-25T20:47:12-03:00",
+      "tipo": "exportacao",
+      "situacao": "sucesso",
+      "mensagem": "Cinco arquivos da plataforma gerados localmente.",
+      "ciclo_id": "af7dfbb0ac90",
+      "arquivos_exportados": 5
+    },
+    {
+      "data_hora": "2026-12-25T18:26:27-03:00",
+      "tipo": "processamento",
+      "situacao": "sucesso",
+      "mensagem": "Processamento do ciclo concluído.",
+      "ciclo_id": "f5a858e604ac",
+      "duracao_segundos": 18.6
+    },
+    {
+      "data_hora": "2026-12-25T18:26:26-03:00",
+      "tipo": "publicacao",
+      "situacao": "adiada_ou_sem_alteracoes",
+      "mensagem": "Sem envio neste ciclo: intervalo de quatro horas ou arquivos sem alterações.",
+      "ciclo_id": "f5a858e604ac"
+    },
+    {
+      "data_hora": "2026-12-25T18:26:26-03:00",
+      "tipo": "exportacao",
+      "situacao": "sucesso",
+      "mensagem": "Cinco arquivos da plataforma gerados localmente.",
+      "ciclo_id": "f5a858e604ac",
+      "arquivos_exportados": 5
+    },
+    {
+      "data_hora": "2026-12-25T18:22:36-03:00",
+      "tipo": "processamento",
+      "situacao": "sucesso",
+      "mensagem": "Processamento do ciclo concluído.",
+      "ciclo_id": "f26e9204e535",
+      "duracao_segundos": 36.8
+    },
+    {
+      "data_hora": "2026-12-25T18:22:36-03:00",
+      "tipo": "publicacao",
+      "situacao": "adiada_ou_sem_alteracoes",
+      "mensagem": "Sem envio neste ciclo: intervalo de quatro horas ou arquivos sem alterações.",
+      "ciclo_id": "f26e9204e535"
+    },
+    {
+      "data_hora": "2026-12-25T18:22:36-03:00",
+      "tipo": "exportacao",
+      "situacao": "sucesso",
+      "mensagem": "Cinco arquivos da plataforma gerados localmente.",
+      "ciclo_id": "f26e9204e535",
+      "arquivos_exportados": 5
+    },
+    {
+      "data_hora": "2026-12-25T18:01:41-03:00",
+      "tipo": "processamento",
+      "situacao": "sucesso",
+      "mensagem": "Processamento do ciclo concluído.",
+      "ciclo_id": "339696dae9b6",
+      "duracao_segundos": 17.9
+    },
+    {
+      "data_hora": "2026-12-25T18:01:41-03:00",
+      "tipo": "publicacao",
+      "situacao": "adiada_ou_sem_alteracoes",
+      "mensagem": "Sem envio neste ciclo: intervalo de quatro horas ou arquivos sem alterações.",
+      "ciclo_id": "339696dae9b6"
+    },
+    {
+      "data_hora": "2026-12-25T18:01:40-03:00",
+      "tipo": "exportacao",
+      "situacao": "sucesso",
+      "mensagem": "Cinco arquivos da plataforma gerados localmente.",
+      "ciclo_id": "339696dae9b6",
+      "arquivos_exportados": 5
+    },
+    {
+      "data_hora": "2026-12-25T18:00:25-03:00",
+      "tipo": "processamento",
+      "situacao": "sucesso",
+      "mensagem": "Processamento do ciclo concluído.",
+      "ciclo_id": "674196111bac",
+      "duracao_segundos": 18.6
+    },
+    {
+      "data_hora": "2026-12-25T18:00:25-03:00",
+      "tipo": "publicacao",
+      "situacao": "adiada_ou_sem_alteracoes",
+      "mensagem": "Sem envio neste ciclo: intervalo de quatro horas ou arquivos sem alterações.",
+      "ciclo_id": "674196111bac"
+    },
+    {
+      "data_hora": "2026-12-25T18:00:25-03:00",
+      "tipo": "exportacao",
+      "situacao": "sucesso",
+      "mensagem": "Cinco arquivos da plataforma gerados localmente.",
+      "ciclo_id": "674196111bac",
+      "arquivos_exportados": 5
+    },
+    {
+      "data_hora": "2026-12-25T17:08:20-03:00",
+      "tipo": "processamento",
+      "situacao": "sucesso",
+      "mensagem": "Processamento do ciclo concluído.",
+      "ciclo_id": "daa585e82f7b",
+      "duracao_segundos": 42.6
+    },
+    {
+      "data_hora": "2026-12-25T17:08:20-03:00",
+      "tipo": "publicacao",
+      "situacao": "adiada_ou_sem_alteracoes",
+      "mensagem": "Sem envio neste ciclo: intervalo de quatro horas ou arquivos sem alterações.",
+      "ciclo_id": "daa585e82f7b"
+    },
+    {
+      "data_hora": "2026-12-25T17:08:20-03:00",
+      "tipo": "exportacao",
+      "situacao": "sucesso",
+      "mensagem": "Cinco arquivos da plataforma gerados localmente.",
+      "ciclo_id": "daa585e82f7b",
+      "arquivos_exportados": 5
+    },
+    {
+      "data_hora": "2026-12-25T16:46:50-03:00",
+      "tipo": "processamento",
+      "situacao": "sucesso",
+      "mensagem": "Processamento do ciclo concluído.",
+      "ciclo_id": "7874a4d228fd",
+      "duracao_segundos": 11.6
+    },
+    {
+      "data_hora": "2026-12-25T16:46:50-03:00",
+      "tipo": "publicacao",
+      "situacao": "adiada_ou_sem_alteracoes",
+      "mensagem": "Sem envio neste ciclo: intervalo de quatro horas ou arquivos sem alterações.",
+      "ciclo_id": "7874a4d228fd"
+    },
+    {
+      "data_hora": "2026-12-25T16:46:50-03:00",
+      "tipo": "exportacao",
+      "situacao": "sucesso",
+      "mensagem": "Cinco arquivos da plataforma gerados localmente.",
+      "ciclo_id": "7874a4d228fd",
+      "arquivos_exportados": 5
+    },
+    {
+      "data_hora": "2026-12-25T16:26:26-03:00",
+      "tipo": "processamento",
+      "situacao": "sucesso",
+      "mensagem": "Processamento do ciclo concluído.",
+      "ciclo_id": "df00e5221f3a",
+      "duracao_segundos": 15.1
+    },
+    {
+      "data_hora": "2026-12-25T16:26:26-03:00",
+      "tipo": "publicacao",
+      "situacao": "adiada_ou_sem_alteracoes",
+      "mensagem": "Sem envio neste ciclo: intervalo de quatro horas ou arquivos sem alterações.",
+      "ciclo_id": "df00e5221f3a"
+    },
+    {
+      "data_hora": "2026-12-25T16:26:26-03:00",
+      "tipo": "exportacao",
+      "situacao": "sucesso",
+      "mensagem": "Cinco arquivos da plataforma gerados localmente.",
+      "ciclo_id": "df00e5221f3a",
+      "arquivos_exportados": 5
+    },
+    {
+      "data_hora": "2026-12-25T16:22:19-03:00",
+      "tipo": "processamento",
+      "situacao": "sucesso",
+      "mensagem": "Processamento do ciclo concluído.",
+      "ciclo_id": "109686dd7b35",
+      "duracao_segundos": 18.0
+    },
+    {
+      "data_hora": "2026-12-25T16:22:19-03:00",
+      "tipo": "publicacao",
+      "situacao": "adiada_ou_sem_alteracoes",
+      "mensagem": "Sem envio neste ciclo: intervalo de quatro horas ou arquivos sem alterações.",
+      "ciclo_id": "109686dd7b35"
+    },
+    {
+      "data_hora": "2026-12-25T16:22:19-03:00",
+      "tipo": "exportacao",
+      "situacao": "sucesso",
+      "mensagem": "Cinco arquivos da plataforma gerados localmente.",
+      "ciclo_id": "109686dd7b35",
+      "arquivos_exportados": 5
+    },
+    {
+      "data_hora": "2026-12-25T16:20:49-03:00",
+      "tipo": "processamento",
+      "situacao": "sucesso",
+      "mensagem": "Processamento do ciclo concluído.",
+      "ciclo_id": "0ff509f7cadb",
+      "duracao_segundos": 19.6
+    },
+    {
+      "data_hora": "2026-12-25T16:20:49-03:00",
+      "tipo": "publicacao",
+      "situacao": "sucesso",
+      "mensagem": "Dados enviados ao GitHub; aguardando disponibilização no Pages.",
+      "ciclo_id": "0ff509f7cadb"
+    },
     {
       "data_hora": "2026-12-25T16:20:41-03:00",
       "tipo": "exportacao",
@@ -594,213 +801,6 @@
       "situacao": "sucesso",
       "mensagem": "Cinco arquivos da plataforma gerados localmente.",
       "ciclo_id": "00a57adb870b",
-      "arquivos_exportados": 5
-    },
-    {
-      "data_hora": "2026-12-22T21:51:57-03:00",
-      "tipo": "processamento",
-      "situacao": "sucesso",
-      "mensagem": "Processamento do ciclo concluído.",
-      "ciclo_id": "acc4a019850b",
-      "duracao_segundos": 74.2
-    },
-    {
-      "data_hora": "2026-12-22T21:51:57-03:00",
-      "tipo": "publicacao",
-      "situacao": "adiada_ou_sem_alteracoes",
-      "mensagem": "Sem envio neste ciclo: intervalo de quatro horas ou arquivos sem alterações.",
-      "ciclo_id": "acc4a019850b"
-    },
-    {
-      "data_hora": "2026-12-22T21:51:57-03:00",
-      "tipo": "exportacao",
-      "situacao": "sucesso",
-      "mensagem": "Cinco arquivos da plataforma gerados localmente.",
-      "ciclo_id": "acc4a019850b",
-      "arquivos_exportados": 5
-    },
-    {
-      "data_hora": "2026-12-22T16:22:20-03:00",
-      "tipo": "processamento",
-      "situacao": "sucesso",
-      "mensagem": "Processamento do ciclo concluído.",
-      "ciclo_id": "0f0e664f0093",
-      "duracao_segundos": 19.4
-    },
-    {
-      "data_hora": "2026-12-22T16:22:20-03:00",
-      "tipo": "publicacao",
-      "situacao": "adiada_ou_sem_alteracoes",
-      "mensagem": "Sem envio neste ciclo: intervalo de quatro horas ou arquivos sem alterações.",
-      "ciclo_id": "0f0e664f0093"
-    },
-    {
-      "data_hora": "2026-12-22T16:22:20-03:00",
-      "tipo": "exportacao",
-      "situacao": "sucesso",
-      "mensagem": "Cinco arquivos da plataforma gerados localmente.",
-      "ciclo_id": "0f0e664f0093",
-      "arquivos_exportados": 5
-    },
-    {
-      "data_hora": "2026-12-22T16:17:31-03:00",
-      "tipo": "processamento",
-      "situacao": "sucesso",
-      "mensagem": "Processamento do ciclo concluído.",
-      "ciclo_id": "3847d9f34d57",
-      "duracao_segundos": 71.1
-    },
-    {
-      "data_hora": "2026-12-22T16:17:31-03:00",
-      "tipo": "publicacao",
-      "situacao": "sucesso",
-      "mensagem": "Dados enviados ao GitHub; aguardando disponibilização no Pages.",
-      "ciclo_id": "3847d9f34d57"
-    },
-    {
-      "data_hora": "2026-12-22T16:17:17-03:00",
-      "tipo": "exportacao",
-      "situacao": "sucesso",
-      "mensagem": "Cinco arquivos da plataforma gerados localmente.",
-      "ciclo_id": "3847d9f34d57",
-      "arquivos_exportados": 5
-    },
-    {
-      "data_hora": "2026-12-22T15:08:12-03:00",
-      "tipo": "processamento",
-      "situacao": "sucesso",
-      "mensagem": "Processamento do ciclo concluído.",
-      "ciclo_id": "a3cd7fa94382",
-      "duracao_segundos": 30.5
-    },
-    {
-      "data_hora": "2026-12-22T15:08:12-03:00",
-      "tipo": "publicacao",
-      "situacao": "adiada_ou_sem_alteracoes",
-      "mensagem": "Sem envio neste ciclo: intervalo de quatro horas ou arquivos sem alterações.",
-      "ciclo_id": "a3cd7fa94382"
-    },
-    {
-      "data_hora": "2026-12-22T15:08:12-03:00",
-      "tipo": "exportacao",
-      "situacao": "sucesso",
-      "mensagem": "Cinco arquivos da plataforma gerados localmente.",
-      "ciclo_id": "a3cd7fa94382",
-      "arquivos_exportados": 5
-    },
-    {
-      "data_hora": "2026-12-22T14:00:23-03:00",
-      "tipo": "processamento",
-      "situacao": "sucesso",
-      "mensagem": "Processamento do ciclo concluído.",
-      "ciclo_id": "50b92a4deb90",
-      "duracao_segundos": 11.1
-    },
-    {
-      "data_hora": "2026-12-22T14:00:23-03:00",
-      "tipo": "publicacao",
-      "situacao": "adiada_ou_sem_alteracoes",
-      "mensagem": "Sem envio neste ciclo: intervalo de quatro horas ou arquivos sem alterações.",
-      "ciclo_id": "50b92a4deb90"
-    },
-    {
-      "data_hora": "2026-12-22T14:00:23-03:00",
-      "tipo": "exportacao",
-      "situacao": "sucesso",
-      "mensagem": "Cinco arquivos da plataforma gerados localmente.",
-      "ciclo_id": "50b92a4deb90",
-      "arquivos_exportados": 5
-    },
-    {
-      "data_hora": "2026-12-22T13:08:00-03:00",
-      "tipo": "processamento",
-      "situacao": "sucesso",
-      "mensagem": "Processamento do ciclo concluído.",
-      "ciclo_id": "7b965e7d6dbf",
-      "duracao_segundos": 23.0
-    },
-    {
-      "data_hora": "2026-12-22T13:08:00-03:00",
-      "tipo": "publicacao",
-      "situacao": "adiada_ou_sem_alteracoes",
-      "mensagem": "Sem envio neste ciclo: intervalo de quatro horas ou arquivos sem alterações.",
-      "ciclo_id": "7b965e7d6dbf"
-    },
-    {
-      "data_hora": "2026-12-22T13:08:00-03:00",
-      "tipo": "exportacao",
-      "situacao": "sucesso",
-      "mensagem": "Cinco arquivos da plataforma gerados localmente.",
-      "ciclo_id": "7b965e7d6dbf",
-      "arquivos_exportados": 5
-    },
-    {
-      "data_hora": "2026-12-22T12:01:15-03:00",
-      "tipo": "processamento",
-      "situacao": "sucesso",
-      "mensagem": "Processamento do ciclo concluído.",
-      "ciclo_id": "23753b554ef6",
-      "duracao_segundos": 43.3
-    },
-    {
-      "data_hora": "2026-12-22T12:01:15-03:00",
-      "tipo": "publicacao",
-      "situacao": "sucesso",
-      "mensagem": "Dados enviados ao GitHub; aguardando disponibilização no Pages.",
-      "ciclo_id": "23753b554ef6"
-    },
-    {
-      "data_hora": "2026-12-22T12:00:53-03:00",
-      "tipo": "exportacao",
-      "situacao": "sucesso",
-      "mensagem": "Cinco arquivos da plataforma gerados localmente.",
-      "ciclo_id": "23753b554ef6",
-      "arquivos_exportados": 5
-    },
-    {
-      "data_hora": "2026-12-22T11:29:13-03:00",
-      "tipo": "processamento",
-      "situacao": "sucesso",
-      "mensagem": "Processamento do ciclo concluído.",
-      "ciclo_id": "e638c3767c02",
-      "duracao_segundos": 123.1
-    },
-    {
-      "data_hora": "2026-12-22T11:29:13-03:00",
-      "tipo": "publicacao",
-      "situacao": "adiada_ou_sem_alteracoes",
-      "mensagem": "Sem envio neste ciclo: intervalo de quatro horas ou arquivos sem alterações.",
-      "ciclo_id": "e638c3767c02"
-    },
-    {
-      "data_hora": "2026-12-22T11:29:12-03:00",
-      "tipo": "exportacao",
-      "situacao": "sucesso",
-      "mensagem": "Cinco arquivos da plataforma gerados localmente.",
-      "ciclo_id": "e638c3767c02",
-      "arquivos_exportados": 5
-    },
-    {
-      "data_hora": "2026-12-21T18:00:12-03:00",
-      "tipo": "processamento",
-      "situacao": "sucesso",
-      "mensagem": "Processamento do ciclo concluído.",
-      "ciclo_id": "dcf21a1eb9d5",
-      "duracao_segundos": 8.3
-    },
-    {
-      "data_hora": "2026-12-21T18:00:12-03:00",
-      "tipo": "publicacao",
-      "situacao": "adiada_ou_sem_alteracoes",
-      "mensagem": "Sem envio neste ciclo: intervalo de quatro horas ou arquivos sem alterações.",
-      "ciclo_id": "dcf21a1eb9d5"
-    },
-    {
-      "data_hora": "2026-12-21T18:00:12-03:00",
-      "tipo": "exportacao",
-      "situacao": "sucesso",
-      "mensagem": "Cinco arquivos da plataforma gerados localmente.",
-      "ciclo_id": "dcf21a1eb9d5",
       "arquivos_exportados": 5
     }
   ]
